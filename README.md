@@ -217,7 +217,3 @@ GitHub: [@AryaAmlan10](https://github.com/AryaAmlan10)
 This project is distributed under the license included in this repository. See the [LICENSE](LICENSE) file for details.
 
 ---
-
-\<p align="center">
-&#x20; Made with ❤️ using Electron, HTML, CSS, and JavaScript.
-\</p>
