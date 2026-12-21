@@ -215,5 +215,3 @@ GitHub: [@AryaAmlan10](https://github.com/AryaAmlan10)
 ## 📄 License
 
 This project is distributed under the license included in this repository. See the [LICENSE](LICENSE) file for details.
-
----
