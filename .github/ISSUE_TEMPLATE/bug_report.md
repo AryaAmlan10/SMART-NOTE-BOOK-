@@ -7,32 +7,52 @@ assignees: ''
 
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+---
+name: Bug Report
+about: Report a bug or unexpected behaviour in Smart Notebook
+title: "[BUG] "
+labels: bug
+assignees: ""
+---
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
+## Bug Description
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+A clear and concise description of the bug.
 
-**Screenshots**
-If applicable, add screenshots to help explain your problem.
+## Steps to Reproduce
 
-**Desktop (please complete the following information):**
- - OS: [e.g. iOS]
- - Browser [e.g. chrome, safari]
- - Version [e.g. 22]
+Steps to reproduce the behaviour:
 
-**Smartphone (please complete the following information):**
- - Device: [e.g. iPhone6]
- - OS: [e.g. iOS8.1]
- - Browser [e.g. stock browser, safari]
- - Version [e.g. 22]
+1. Open Smart Notebook.
+2. Navigate to '...'.
+3. Click on '...'.
+4. Observe the issue.
 
-**Additional context**
-Add any other context about the problem here.
+## Expected Behaviour
+
+Describe what you expected to happen.
+
+## Actual Behaviour
+
+Describe what actually happened.
+
+## Screenshots or Screen Recordings
+
+If possible, attach screenshots or screen recordings to help explain the issue.
+
+## Environment Information
+
+- **Operating System:** (e.g., Windows 10 / Windows 11)
+- **Smart Notebook Version:**
+- **Application Type:** Desktop Application
+- **Node.js Version:** (if running from source)
+
+## Additional Information
+
+Add any other information about the bug here.
+
+## Checklist
+
+- [ ] I have checked that this bug has not already been reported.
+- [ ] I have provided clear steps to reproduce the issue.
+- [ ] I have included relevant screenshots or additional information.
