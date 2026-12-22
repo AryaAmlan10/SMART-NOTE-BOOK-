@@ -102,20 +102,26 @@ Designed to work offline, Smart Notebook stores your data locally so you can acc
 ```text
 SMART-NOTE-BOOK-/
 │
+├── assets/
+│   └── icons/
+│       └── smart-notebook-icon.ico
+│
+├── src/
+│   ├── js/
+│   │   └── app.js
+│   │
+│   └── styles/
+│       └── style.css
+│
 ├── index.html
 ├── main.js
 ├── preload.js
+│
 ├── package.json
 ├── package-lock.json
-├── README.md
+├── .gitignore
 ├── LICENSE
-│
-└── src/
-    ├── js/
-    │   └── app.js
-    │
-    └── styles/
-        └── style.css
+└── README.md
 ```
 
 ---
