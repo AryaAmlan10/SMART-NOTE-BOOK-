@@ -1,0 +1,51 @@
+{
+  "name": "smart-note-book-",
+  "version": "1.0.0",
+  "productName": "Smart Notebook",
+  "description": "A modern desktop application for personal notes and study management.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win nsis"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AryaAmlan10/SMART-NOTE-BOOK-.git"
+  },
+  "keywords": [
+    "smart-notebook",
+    "digital-notebook",
+    "study-notes",
+    "electron",
+    "productivity"
+  ],
+  "author": "Arya Amlan Gouda",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AryaAmlan10/SMART-NOTE-BOOK-/issues"
+  },
+  "homepage": "https://github.com/AryaAmlan10/SMART-NOTE-BOOK-#readme",
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.aryaa.smartnotebook",
+    "productName": "Smart Notebook",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icons/smart-notebook-icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Smart Notebook"
+    }
+  }
+}

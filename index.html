@@ -1,0 +1,775 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:;">
+
+    <title>Smart Notebook</title>
+
+    <link rel="stylesheet" href="src/styles/style.css">
+</head>
+
+<body>
+
+<!-- MAGICAL SPLASH SCREEN -->
+<div id="splash-screen">
+
+    <div class="particles"></div>
+
+    <div class="splash-content">
+
+        <div class="splash-logo">✦</div>
+
+        <h1>Smart Notebook</h1>
+
+        <p>Your Digital Space</p>
+
+        <div class="splash-loader">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <div>
+                <h2>Smart Notebook</h2>
+                <p>Your Digital Space</p>
+            </div>
+        </div>
+
+        <div class="sidebar-section">
+            <p class="section-title">WORKSPACE</p>
+
+            <a href="#" class="nav-item active" data-page="dashboard">
+                <span>⌂</span> Dashboard
+            </a>
+
+            <a href="#" class="nav-item" data-page="personal">
+                <span>📝</span> Personal Notebook
+            </a>
+
+            <a href="#" class="nav-item" data-page="study">
+                <span>📚</span> Study Notebook
+            </a>
+
+            <a href="#" class="nav-item" data-page="flashcards">
+                <span>🗂️</span> Flashcards
+            </a>
+
+        </div>
+
+        <div class="sidebar-section">
+            <p class="section-title">MANAGEMENT</p>
+
+            <a href="#" class="nav-item" data-page="favorites">
+                <span>⭐</span> Favorites
+            </a>
+
+            <a href="#" class="nav-item" data-page="trash">
+                <span>🗑</span> Trash
+            </a>
+
+            <a href="#" class="nav-item" data-page="settings">
+                <span>⚙️</span> Settings
+            </a>
+
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="profile-avatar">A</div>
+                <div>
+                    <h4>Arya</h4>
+                    <p>Personal Workspace</p>
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- DASHBOARD PAGE -->
+        <section class="page active" id="dashboard">
+
+            <header class="topbar">
+
+                <div>
+                    <p class="greeting">WELCOME TO YOUR WORKSPACE</p>
+                    <h1>Good Morning, Arya! 👋</h1>
+                </div>
+
+                <div class="topbar-actions">
+
+                    <input
+                        type="search"
+                        class="search-box"
+                        id="dashboard-search"
+                        placeholder="Search your notes..."
+                    >
+
+                    <button class="icon-button"
+                            aria-label="Notifications">♧</button>
+
+                </div>
+
+            </header>
+
+            <div id="dashboard-search-results" class="notes-grid"></div>
+
+            <section class="welcome-card">
+
+                <div class="welcome-text">
+
+                    <p>YOUR IDEAS, YOUR SPACE</p>
+
+                    <h2>Organize your thoughts.<br>
+                        Simplify your learning.</h2>
+
+                    <span>
+                        Keep your personal notes and study materials
+                        organized in one beautiful place.
+                    </span>
+
+                    <div class="create-note-options">
+
+                        <button class="primary-button">
+                            + Full Page Editor
+                        </button>
+
+                        <button class="secondary-button" id="popup-editor-button">
+                            + Popup Editor
+                        </button>
+
+                        <button class="secondary-button" id="side-editor-button">
+                            + Side Panel Editor
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="welcome-decoration">
+                    <div class="decoration-circle">✦</div>
+                    <div class="decoration-note">📓</div>
+                </div>
+
+            </section>
+
+
+            <section class="content-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Quick Access</h2>
+                        <p>Choose your workspace to get started.</p>
+                    </div>
+                </div>
+
+                <div class="workspace-grid">
+
+                    <div class="workspace-card personal-card">
+                        <div class="workspace-icon">📝</div>
+                        <h3>Personal Notebook</h3>
+                        <p>Manage your daily thoughts, ideas,
+                           plans and personal notes.</p>
+                        <span class="card-arrow">Explore →</span>
+                    </div>
+
+                    <div class="workspace-card study-card">
+                        <div class="workspace-icon">📚</div>
+                        <h3>Study Notebook</h3>
+                        <p>Organize your subjects, learning
+                           materials and academic notes.</p>
+                        <span class="card-arrow">Explore →</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <section class="content-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Recent Activity</h2>
+                        <p>Your recently accessed workspace.</p>
+                    </div>
+                </div>
+
+                <div class="empty-state">
+                    <div>📂</div>
+                    <h3>No recent activity yet</h3>
+                    <p>Your recently created notes will appear here.</p>
+                </div>
+
+            </section>
+
+
+            <footer class="footer">
+                Smart Notebook © 2026 · Organize Your Thoughts,
+                Simplify Your Life.
+            </footer>
+
+        </section>
+
+
+        <!-- PERSONAL NOTEBOOK PAGE -->
+        <section class="page" id="personal">
+
+            <header class="topbar">
+
+                <div>
+                    <p class="greeting">YOUR PERSONAL SPACE</p>
+                    <h1>Personal Notebook 📝</h1>
+                </div>
+
+            </header>
+
+
+            <div class="notes-toolbar">
+
+                <h2>My Personal Notes</h2>
+
+                <input
+                    type="search"
+                    class="search-box"
+                    id="personal-search"
+                    placeholder="Search personal notes..."
+                >
+
+                <!-- PERSONAL CATEGORY FILTER -->
+                <select id="personal-category-filter" class="search-box">
+
+                    <option value="all">All Categories</option>
+                    <option value="Uncategorized">Uncategorized</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Projects">Projects</option>
+                    <option value="Important">Important</option>
+                    <option value="Ideas">Ideas</option>
+                    <option value="Work">Work</option>
+
+                </select>
+
+
+                <!-- PERSONAL TAG FILTER -->
+                <input
+                    type="search"
+                    id="personal-tag-filter"
+                    class="search-box"
+                    placeholder="Filter by tag..."
+                >
+
+
+                <button class="primary-button" id="personal-create-note">
+                    + Create Note
+                </button>
+
+            </div>
+
+
+            <div class="notes-grid" id="personal-notes-list">
+
+                <div class="empty-state">
+                    <div>📝</div>
+                    <h3>No personal notes yet</h3>
+                    <p>Your saved personal notes will appear here.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STUDY NOTEBOOK PAGE -->
+        <section class="page" id="study">
+
+            <header class="topbar">
+
+                <div>
+                    <p class="greeting">YOUR LEARNING SPACE</p>
+                    <h1>Study Notebook 📚</h1>
+                </div>
+
+            </header>
+
+
+            <div class="notes-toolbar">
+
+                <h2>My Study Notes</h2>
+
+                <input
+                    type="search"
+                    class="search-box"
+                    id="study-search"
+                    placeholder="Search study notes..."
+                >
+
+
+                <!-- STUDY CATEGORY FILTER -->
+                <select id="study-category-filter" class="search-box">
+
+                    <option value="all">All Categories</option>
+                    <option value="Uncategorized">Uncategorized</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Projects">Projects</option>
+                    <option value="Important">Important</option>
+                    <option value="Ideas">Ideas</option>
+                    <option value="Work">Work</option>
+
+                </select>
+
+
+                <!-- STUDY TAG FILTER -->
+                <input
+                    type="search"
+                    id="study-tag-filter"
+                    class="search-box"
+                    placeholder="Filter by tag..."
+                >
+
+
+                <button class="primary-button" id="study-create-note">
+                    + Create Note
+                </button>
+
+            </div>
+
+
+            <div class="notes-grid" id="study-notes-list">
+
+                <div class="empty-state">
+                    <div>📚</div>
+                    <h3>No study notes yet</h3>
+                    <p>Your saved study notes will appear here.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FLASHCARDS PAGE -->
+        <section class="page" id="flashcards">
+
+            <header class="topbar">
+
+                <div>
+                    <p class="greeting">YOUR REVISION SPACE</p>
+                    <h1>Flashcards 🗂️</h1>
+                </div>
+
+            </header>
+
+            <div class="notes-toolbar">
+
+                <h2>My Flashcards</h2>
+
+                <input
+                    type="search"
+                    class="search-box"
+                    id="flashcard-search"
+                    placeholder="Search flashcards..."
+                >
+
+                <button class="primary-button" id="create-flashcard">
+                    + Create Flashcard
+                </button>
+
+            </div>
+
+<!-- CREATE FLASHCARD FORM -->
+<div class="flashcard-form-container" id="flashcard-form-container" hidden>
+
+    <div class="flashcard-form">
+
+        <div class="flashcard-form-header">
+            <div class="flashcard-header-icon">✦</div>
+
+            <div>
+                <h2 id="flashcard-form-title">Create New Flashcard</h2>
+                <p>Build your next revision card</p>
+            </div>
+        </div>
+
+        <div class="flashcard-form-divider"></div>
+
+        <div class="flashcard-field">
+            <label for="flashcard-question">
+                <span>01</span> Question
+            </label>
+
+            <textarea
+                id="flashcard-question"
+                placeholder="Write your question here..."
+                required
+            ></textarea>
+        </div>
+
+        <div class="flashcard-field">
+            <label for="flashcard-answer">
+                <span>02</span> Answer
+            </label>
+
+            <textarea
+                id="flashcard-answer"
+                placeholder="Write the answer here..."
+                required
+            ></textarea>
+        </div>
+
+        <div class="flashcard-form-row">
+
+            <div class="flashcard-field">
+                <label for="flashcard-subject">Subject</label>
+
+                <input
+                    type="text"
+                    id="flashcard-subject"
+                    placeholder="e.g. Python"
+                    required
+                >
+            </div>
+
+            <div class="flashcard-field">
+                <label for="flashcard-difficulty">Difficulty</label>
+
+                <select id="flashcard-difficulty">
+                    <option value="Easy">Easy</option>
+                    <option value="Medium" selected>Medium</option>
+                    <option value="Hard">Hard</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="flashcard-form-divider"></div>
+
+        <div class="flashcard-form-actions">
+            <button type="button" id="cancel-flashcard">
+                Cancel
+            </button>
+
+            <button
+                type="button"
+                id="save-flashcard"
+                class="primary-button"
+            >
+                ✦ Save Flashcard
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FLASHCARDS DISPLAY AREA -->
+<div class="notes-grid" id="flashcards-list">
+
+    <div class="empty-state">
+        <div>🗂️</div>
+        <h3>No flashcards yet</h3>
+        <p>Create your first flashcard to start revising.</p>
+    </div>
+
+</div>
+
+        </section>
+
+
+        <!-- FAVORITES PAGE -->
+        <section class="page" id="favorites">
+
+            <header class="topbar">
+
+                <div>
+                    <p class="greeting">YOUR IMPORTANT NOTES</p>
+                    <h1>Favorites ⭐</h1>
+                </div>
+
+            </header>
+
+            <div class="empty-state">
+                <div>⭐</div>
+                <h3>No favorite notes yet</h3>
+                <p>Your favorite notes will appear here.</p>
+            </div>
+
+        </section>
+
+
+        <!-- TRASH PAGE -->
+        <section class="page" id="trash">
+
+            <header class="topbar">
+
+                <div>
+                    <p class="greeting">DELETED NOTES</p>
+                    <h1>Trash 🗑</h1>
+                </div>
+
+            </header>
+
+            <div class="empty-state">
+                <div>🗑</div>
+                <h3>Your trash is empty</h3>
+                <p>Deleted notes will appear here.</p>
+            </div>
+
+        </section>
+
+
+        <!-- SETTINGS PAGE -->
+        <section class="page" id="settings">
+
+            <header class="topbar">
+                <div>
+                    <p class="greeting">CUSTOMIZE YOUR WORKSPACE</p>
+                    <h1>Settings ⚙️</h1>
+                </div>
+            </header>
+
+            <div class="content-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Appearance</h2>
+                        <p>Customize how Smart Notebook looks.</p>
+                    </div>
+                </div>
+
+                <div class="settings-card">
+
+                    <h3>Theme Mode</h3>
+                    <p>Choose your preferred appearance.</p>
+
+                    <select id="theme-mode">
+                        <option value="light">Light Mode</option>
+                        <option value="dark">Dark Mode</option>
+                    </select>
+
+                </div>
+
+                <div class="settings-card">
+
+                    <h3>Accent Color</h3>
+                    <p>Choose your workspace theme color.</p>
+
+                    <select id="theme-color">
+                        <option value="purple">Purple</option>
+                        <option value="blue">Blue</option>
+                        <option value="green">Green</option>
+                        <option value="pink">Pink</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="content-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Editor Preferences</h2>
+                        <p>Customize your writing experience.</p>
+                    </div>
+                </div>
+
+                <div class="settings-card">
+
+                    <h3>Editor Font Size</h3>
+                    <p>Choose your preferred writing size.</p>
+
+                    <select id="editor-font-size">
+                        <option value="14">Small</option>
+                        <option value="16" selected>Medium</option>
+                        <option value="18">Large</option>
+                        <option value="20">Extra Large</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOTE EDITOR -->
+        <section id="note-editor" class="note-editor">
+
+            <div class="editor-header">
+
+                <input
+                    type="text"
+                    id="note-title"
+                    placeholder="Untitled Note"
+                >
+
+                <div class="editor-actions">
+
+                    <button id="close-editor">Close</button>
+
+                    <div class="export-format-container">
+
+                        <label>Export Format</label>
+
+                        <div class="export-format-options">
+
+                            <button class="export-format active" data-format="txt">
+                                TXT
+                            </button>
+
+                            <button class="export-format" data-format="html">
+                                HTML
+                            </button>
+
+                            <button class="export-format" data-format="pdf">
+                                PDF
+                            </button>
+
+                            <button class="export-format" data-format="json">
+                                JSON
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <button id="export-file">Export File</button>
+
+                    <button id="save-note">Save Note</button>
+
+                </div>
+
+            </div>
+
+            <p id="autosave-status"></p>
+
+
+            <!-- NOTE CATEGORY -->
+            <div class="editor-details">
+
+                <div class="category-section">
+
+                    <label for="note-category">Category</label>
+
+                    <select id="note-category">
+                        <option value="Uncategorized">Uncategorized</option>
+                        <option value="Programming">Programming</option>
+                        <option value="Personal">Personal</option>
+                        <option value="Projects">Projects</option>
+                        <option value="Important">Important</option>
+                        <option value="Ideas">Ideas</option>
+                        <option value="Work">Work</option>
+                    </select>
+
+                </div>
+
+
+                <div class="tags-section">
+
+                    <label for="note-tags">Tags</label>
+
+                    <input
+                        type="text"
+                        id="note-tags"
+                        placeholder="Enter tags separated by commas"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- RICH TEXT EDITOR TOOLBAR -->
+            <div class="editor-toolbar">
+
+                <button type="button" data-command="bold" title="Bold">
+                    <b>B</b>
+                </button>
+
+                <button type="button" data-command="italic" title="Italic">
+                    <i>I</i>
+                </button>
+
+                <button type="button" data-command="underline" title="Underline">
+                    <u>U</u>
+                </button>
+
+                <span class="toolbar-divider"></span>
+
+                <select id="heading-format" title="Text Heading">
+                    <option value="p">Normal Text</option>
+                    <option value="h1">Heading 1</option>
+                    <option value="h2">Heading 2</option>
+                </select>
+
+                <span class="toolbar-divider"></span>
+
+                <button type="button" data-command="insertUnorderedList" title="Bullet List">
+                    • List
+                </button>
+
+                <button type="button" data-command="insertOrderedList" title="Numbered List">
+                    1. List
+                </button>
+
+                <span class="toolbar-divider"></span>
+
+                <label class="color-picker-label" title="Text Color">
+                    A
+                    <input type="color" id="text-color-picker" value="#302052">
+                </label>
+
+                <span class="toolbar-divider"></span>
+
+                <button type="button" data-command="undo" title="Undo">
+                    ↶
+                </button>
+
+                <button type="button" data-command="redo" title="Redo">
+                    ↷
+                </button>
+
+            </div>
+
+
+            <!-- RICH TEXT WRITING AREA -->
+            <div
+                id="note-content"
+                spellcheck="true"
+                class="rich-text-editor"
+                contenteditable="true"
+                data-placeholder="Start writing your thoughts..."
+            ></div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="src/js/app.js"></script>
+
+</body>
+</html>
